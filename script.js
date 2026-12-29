@@ -48,8 +48,10 @@ function multiplicar() {
     //  Salva o texto exato do resultado na memória do navegador
     localStorage.setItem("ultimaMultiplicacao", resultado.innerHTML);
 
-    // Caixinha branca aparece para mostrar o resultado de sucesso
+    // Caixinha branca aparece para mostrar o resultado
     document.querySelector('.container-resultado').style.display = 'block';
+    // mostra o botão de limpar
+    document.getElementById('btn-limpar').style.display= 'inline-block'
 }
 // função de limpar campos
 function limpar() {
@@ -62,7 +64,8 @@ function limpar() {
    // Apaga o registro do navegador para não voltar ao atualizar a página
    localStorage.removeItem("ultimaMultiplicacao");
    document.getElementById('numero1').focus();
-   document.querySelector('.container-resultado').style.display = 'none';    // esconde caixinha branca
+   document.querySelector('.container-resultado').style.display = 'none';   // esconde caixinha branca
+   document.getElementById('btn-limpar').style.display = 'none'             // esconde o botão de limpar
 }
 // função de modo noturno
 function toggleDarkMode() {
