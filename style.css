@@ -61,7 +61,7 @@ input:focus {
 /* =====  CAIXINHA DO RESULTADO (MODO CLARO) ===== */
 .container-resultado {
     background-color: #ffffff; /* Fundo branco da caixinha */
-    max-width: 200px; /* Largura máxima para não ficar gigante na tela do notebook */
+    max-width: 300px; /* Largura máxima para não ficar gigante na tela do notebook */
     margin: 30px auto 0 auto; /* Centraliza na tela e desgruda dos botões */
     padding: 20px;
     border-radius: 12px; /* Cantinhos arredondados combinando com o app */
